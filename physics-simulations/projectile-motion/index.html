@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projectile Motion Lab</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#101820;color:#eef4f7}
+body{max-width:900px;margin:auto;padding:22px}
+h1{margin-bottom:6px}p{color:#b9c8d0}
+.panel{background:#1a2933;border:1px solid #344854;border-radius:14px;padding:16px;margin:14px 0}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+label{display:block;font-weight:600}input{width:100%;margin-top:10px;accent-color:#7bd88f}
+canvas{width:100%;height:auto;background:#0b1319;border-radius:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.stat{background:#243742;padding:12px;border-radius:10px}.stat strong{display:block;font-size:1.2rem}
+small{color:#a9bac3}
+</style>
+</head>
+<body>
+<h1>Projectile Motion Lab</h1>
+<p>Explore how launch speed and angle affect an ideal projectile's path.</p>
+<section class="panel controls">
+<label>Launch speed: <span id="speedText">20</span> m/s
+<input id="speed" type="range" min="5" max="50" value="20"></label>
+<label>Launch angle: <span id="angleText">45</span>°
+<input id="angle" type="range" min="5" max="85" value="45"></label>
+<label>Gravity: <span id="gravityText">9.81</span> m/s²
+<input id="gravity" type="range" min="1" max="20" step=".01" value="9.81"></label>
+</section>
+<section class="panel">
+<canvas id="plot" width="850" height="390" aria-label="Projectile trajectory graph"></canvas>
+<small>Illustrative trajectory; air resistance and changes in gravitational field are ignored.</small>
+</section>
+<section class="panel stats">
+<div class="stat">Time of flight<strong id="time">—</strong><small>seconds</small></div>
+<div class="stat">Maximum height<strong id="height">—</strong><small>metres</small></div>
+<div class="stat">Horizontal range<strong id="range">—</strong><small>metres</small></div>
+</section>
+<section class="panel">
+<strong>Model</strong>
+<p>Horizontal motion: x = (u cos θ)t</p>
+<p>Vertical motion: y = (u sin θ)t − ½gt²</p>
+<p>Time of flight: T = 2u sin θ / g</p>
+<p>Maximum height: H = (u sin θ)² / (2g)</p>
+<p>Range: R = u² sin(2θ) / g</p>
+</section>
+<script>
+const $ = id => document.getElementById(id);
+const canvas = $("plot"), ctx = canvas.getContext("2d");
+function draw(){
+ const u=+$("speed").value, deg=+$("angle").value, g=+$("gravity").value;
+ const a=deg*Math.PI/180, T=2*u*Math.sin(a)/g, H=(u*Math.sin(a))**2/(2*g), R=u*u*Math.sin(2*a)/g;
+ $("speedText").textContent=u.toFixed(0); $("angleText").textContent=deg.toFixed(0); $("gravityText").textContent=g.toFixed(2);
+ $("time").textContent=T.toFixed(2); $("height").textContent=H.toFixed(2); $("range").textContent=R.toFixed(2);
+ const pad=42, maxX=Math.max(R*1.12,1), maxY=Math.max(H*1.25,1);
+ const X=x=>pad+x/maxX*(canvas.width-2*pad), Y=y=>canvas.height-pad-y/maxY*(canvas.height-2*pad);
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+ ctx.strokeStyle="#526975";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(pad,pad);ctx.lineTo(pad,canvas.height-pad);ctx.lineTo(canvas.width-pad,canvas.height-pad);ctx.stroke();
+ ctx.fillStyle="#b9c8d0";ctx.font="13px system-ui";ctx.fillText("Height (m)",pad,20);ctx.fillText("Horizontal distance (m)",canvas.width-190,canvas.height-10);
+ ctx.strokeStyle="#7bd88f";ctx.lineWidth=3;ctx.beginPath();
+ for(let i=0;i<=160;i++){const t=T*i/160,x=u*Math.cos(a)*t,y=Math.max(0,u*Math.sin(a)*t-.5*g*t*t);if(i===0)ctx.moveTo(X(x),Y(y));else ctx.lineTo(X(x),Y(y));}
+ ctx.stroke();
+ ctx.fillStyle="#f3c969";ctx.beginPath();ctx.arc(X(R/2),Y(H),5,0,Math.PI*2);ctx.fill();
+}
+["speed","angle","gravity"].forEach(id=>$(id).addEventListener("input",draw));draw();
+</script>
+</body>
+</html>
