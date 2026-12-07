@@ -1,25 +1,35 @@
-# Engineering Lab
+# Engineering Lab ⚙️
 
-A growing collection of interactive experiments and beginner-friendly tools for **physics, civil engineering, mathematics, and programming**.
+A personal collection of interactive experiments and beginner-friendly tools for physics, civil engineering, mathematics and programming.
 
-## Projects
+## Open the lab
 
-| Area | What's inside |
-|---|---|
-| [Physics simulations](physics-simulations/README.md) | Interactive models that help explore physical ideas |
-| [Civil engineering tools](civil-engineering/README.md) | Small calculators for introductory civil-engineering topics |
-| [Formula library](formula-library/README.md) | Organised formulas, symbols, units, and notes |
-| [Math experiments](math-experiments/README.md) | Visual explorations of mathematical ideas |
+When GitHub Pages is enabled, visit the [Engineering Lab website](https://heisenberg0699.github.io/engineering-lab/).
 
-## First interactive project
+## Interactive projects
 
-Open [Projectile Motion](physics-simulations/projectile-motion/index.html) in a browser. Change the launch angle and speed to explore the ideal projectile path.
+### Physics
+- [Projectile Motion](physics-simulations/projectile-motion/index.html)
+- [2D Vector Lab](physics-simulations/vector-lab/index.html)
+- [Electric Field Explorer](physics-simulations/electric-field/index.html)
+- [Simple Harmonic Motion](physics-simulations/simple-harmonic-motion/index.html)
+- [Wave Interference](physics-simulations/wave-interference/index.html)
 
-## Learning approach
+### Civil engineering
+- [Civil Calculators](civil-engineering/calculators/index.html) — rectangle area, rectangular-prism volume and length conversion
 
-- Keep assumptions visible.
-- Show units with numerical results.
-- Prefer visual explanations and small experiments.
-- Verify calculations before using them in real engineering work.
+### Mathematics
+- [Unit Circle Explorer](math-experiments/unit-circle/index.html)
 
-**Status:** Starter collection — more projects will be added gradually.
+### Reference and workflow
+- [Formula Library](formula-library/README.md)
+- [Lab Notebook Template](LAB_NOTEBOOK_TEMPLATE.md)
+
+## Learning principles
+
+- State assumptions and units.
+- Make calculations transparent.
+- Use simulations to build intuition, not as substitutes for measurements.
+- Verify results before applying them to real engineering work.
+
+**Scope:** Beginner learning project. Not professional engineering software or a substitute for applicable codes, qualified review or site-specific design.
