@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111e">
+<title>Particle Accelerator Laboratory | Engineering Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#07111e;--panel:#0d1b2b;--panel2:#12243a;--line:#263e58;--text:#e9f3ff;--muted:#9bb0c8;--cyan:#62e6f5;--blue:#78a9ff;--amber:#ffc66d;--green:#83efbd;--red:#ff8494}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#173653 0%,var(--bg) 55%);color:var(--text);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--cyan)}.wrap{max-width:1200px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}.brand{color:var(--cyan);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800}.back{color:var(--muted);text-decoration:none}.hero{display:grid;grid-template-columns:1.4fr .8fr;gap:20px;align-items:end;margin:20px 0 24px}.hero h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.02;letter-spacing:-.045em;margin:8px 0 12px}.hero p{color:var(--muted);max-width:720px;margin:0}.tag{display:inline-flex;border:1px solid #315b72;color:var(--cyan);border-radius:999px;padding:5px 10px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.hero-note{border:1px solid var(--line);background:#0d1b2bcc;border-radius:16px;padding:16px;color:var(--muted);font-size:.88rem}.hero-note strong{display:block;color:var(--text);margin-bottom:5px}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,.85fr);gap:18px;align-items:start}.panel{background:linear-gradient(160deg,#102239ee,#0a1726ee);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px #0003;overflow:hidden}.panel-head{padding:15px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}.panel-head h2{font-size:1rem;margin:0}.live{font-size:.72rem;color:var(--green);letter-spacing:.12em;text-transform:uppercase;font-weight:800}.viewport{padding:12px;background:#050d17}.canvas-wrap{position:relative}.canvas-wrap canvas{display:block;width:100%;height:auto;border-radius:10px;background:#06101d}.legend{display:flex;gap:14px;flex-wrap:wrap;padding:12px 5px 2px;color:var(--muted);font-size:.76rem}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}.actions{display:flex;gap:8px;flex-wrap:wrap;padding:13px 16px;border-top:1px solid var(--line)}button{border:1px solid #365573;background:#142b43;color:var(--text);padding:9px 14px;border-radius:10px;font:inherit;font-weight:700;cursor:pointer}button.primary{background:linear-gradient(100deg,#0c879b,#286cc0);border-color:#4ac8df}button:hover{filter:brightness(1.15)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}.controls{padding:16px}.controls h2{font-size:1rem;margin:0 0 12px}.control{padding:12px 0;border-bottom:1px solid #20364d}.control:last-of-type{border:0}.control label{display:flex;justify-content:space-between;gap:10px;font-weight:650}.val{color:var(--cyan);font-variant-numeric:tabular-nums}.control input[type=range]{width:100%;accent-color:var(--cyan);margin:12px 0 2px}.hint{display:block;color:var(--muted);font-size:.74rem}.select{width:100%;margin-top:9px;padding:9px;background:#0a1726;color:var(--text);border:1px solid #365573;border-radius:9px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;padding:12px}.stat{background:#10243a;border:1px solid #233e58;border-radius:12px;padding:11px;min-width:0}.stat small{display:block;color:var(--muted);font-size:.7rem}.stat strong{display:block;font-size:1.12rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.below{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.text-panel{padding:18px}.text-panel h2{font-size:1rem;margin:0 0 9px}.text-panel p,.text-panel li{color:var(--muted);font-size:.88rem}.equation{padding:10px 12px;border-radius:10px;background:#071522;border:1px solid #203a53;color:#b9eaf4;font-family:ui-monospace,monospace;overflow-wrap:anywhere;margin:8px 0}.callout{border-left:3px solid var(--amber);padding:9px 12px;background:#241e16;color:#e9d3ad;border-radius:0 9px 9px 0;font-size:.82rem}.footer{color:#7890a9;font-size:.76rem;margin:20px 2px}.readout{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:.78rem}.readout b{color:var(--green)}@media(max-width:850px){.hero,.layout{grid-template-columns:1fr}.below{grid-template-columns:1fr}}@media(max-width:480px){.wrap{padding:13px}.stats{grid-template-columns:repeat(2,1fr)}.hero{margin-top:12px}.panel-head{padding:13px}.controls{padding:13px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="back" href="../../index.html">← Engineering Lab home</a><div class="brand">Engineering Lab / Physics Division</div></header>
+<section class="hero">
+<div><span class="tag">Interactive experiment  ·  01</span><h1>Particle Accelerator<br>Laboratory</h1><p>Steer a charged particle through an RF accelerating cavity and a magnetic dipole. Tune the fields, watch the trajectory bend, and inspect the particle's changing momentum and energy.</p></div>
+<div class="hero-note"><strong>Experiment objective</strong>Investigate how electric fields transfer energy to a charged particle, while magnetic fields change its direction of travel.</div>
+</section>
+<div class="layout">
+<section class="panel">
+<div class="panel-head"><h2>Beamline · live particle tracking</h2><span class="live" id="runState">● Running</span></div>
+<div class="viewport"><div class="canvas-wrap"><canvas id="scene" width="1000" height="540" role="img" aria-label="Animated particle moving through an RF cavity and magnetic dipole field"></canvas></div><div class="legend"><span><i class="dot" style="background:#62e6f5"></i>Particle path</span><span><i class="dot" style="background:#ffc66d"></i>RF electric field</span><span><i class="dot" style="background:#78a9ff"></i>Dipole magnetic field</span><span><i class="dot" style="background:#83efbd"></i>Particle</span></div></div>
+<div class="actions"><button class="primary" id="play">Ⅱ Pause</button><button id="reset">↺ Reset particle</button><button id="step">＋ Step 1/100 s</button><button id="clear">Clear trail</button></div>
+<div class="stats">
+<div class="stat"><small>Speed / c</small><strong id="speedOut">0.350</strong></div>
+<div class="stat"><small>Lorentz factor γ</small><strong id="gammaOut">1.068</strong></div>
+<div class="stat"><small>Kinetic energy / mc²</small><strong id="energyOut">0.068</strong></div>
+<div class="stat"><small>Elapsed model time</small><strong id="timeOut">0.00</strong></div>
+</div>
+</section>
+<aside class="panel controls">
+<h2>Accelerator controls</h2>
+<div class="control"><label for="charge">Particle charge <span class="val" id="chargeText">+1</span></label><select class="select" id="charge"><option value="1">Positive (+q)</option><option value="-1">Negative (−q)</option></select><span class="hint">Reversing charge reverses the magnetic bend and electric acceleration.</span></div>
+<div class="control"><label for="initial">Injection speed <span class="val" id="initialText">0.35 c</span></label><input id="initial" type="range" min=".10" max=".85" step=".01" value=".35"><span class="hint">Initial speed as a fraction of light speed c.</span></div>
+<div class="control"><label for="electric">RF electric field <span class="val" id="electricText">0.45</span></label><input id="electric" type="range" min="0" max="1.5" step=".01" value=".45"><span class="hint">Peak longitudinal field strength (normalised units).</span></div>
+<div class="control"><label for="frequency">RF frequency <span class="val" id="frequencyText">0.65</span></label><input id="frequency" type="range" min=".1" max="2" step=".01" value=".65"><span class="hint">Oscillation frequency in inverse model-time units.</span></div>
+<div class="control"><label for="magnetic">Dipole magnetic field <span class="val" id="magneticText">0.80</span></label><input id="magnetic" type="range" min="0" max="2" step=".01" value=".80"><span class="hint">Field perpendicular to the screen, inside the blue magnet.</span></div>
+<div class="control"><label for="rate">Simulation rate <span class="val" id="rateText">1.0×</span></label><input id="rate" type="range" min=".25" max="3" step=".25" value="1"><span class="hint">Changes playback speed, not the physical model parameters.</span></div>
+<div class="control"><label for="preset">Experiment preset</label><select class="select" id="preset"><option value="custom">Custom settings</option><option value="gentle">Gentle acceleration</option><option value="strong">Strong RF acceleration</option><option value="bend">Strong magnetic bend</option><option value="negative">Negative particle</option></select></div>
+<div class="readout">Model status: <b id="status">Stable integration</b></div>
+</aside>
+</div>
+<div class="below">
+<section class="panel text-panel"><h2>Physics behind the motion</h2><p>The particle responds to the Lorentz force. Electric and magnetic fields affect it in different ways:</p><div class="equation">dp/dt = q(E + v × B)</div><p>Here p = γmv is relativistic momentum and γ = 1 / √(1 − v²/c²). The electric field can change the particle's kinetic energy. A magnetic field perpendicular to its velocity curves the path but does no work by itself.</p><div class="equation">K = (γ − 1)mc²</div></section>
+<section class="panel text-panel"><h2>How to run an experiment</h2><ol><li>Start with the default positive particle and press Reset.</li><li>Increase the RF electric field and observe the speed and energy readouts.</li><li>Pause, reverse the particle charge, then reset and compare the bend direction.</li><li>Increase the dipole field and compare the curvature of the track.</li><li>Change RF frequency to see how the oscillating cavity field changes during passage.</li></ol><div class="callout">Try changing one control at a time. Record the setting and observation in your lab notebook so you can compare experiments.</div></section>
+</div>
+<section class="panel text-panel" style="margin-top:18px"><h2>Model scope & assumptions</h2><p>This is a two-dimensional, single-particle teaching model in normalised units. The particle has unit mass and unit-magnitude charge, and c = 1 in the simulation's unit system. The RF cavity applies a time-varying electric field along the beam axis over a short region. The dipole magnet applies a uniform out-of-plane magnetic field over a finite region. Relativistic momentum is integrated numerically.</p><p>It does not model a real machine's vacuum system, radio-frequency cavity geometry, fringe fields, focusing lattice, space-charge effects, radiation losses, particle bunches, or engineering tolerances. Its visual scale and field values are illustrative, not design specifications.</p></section>
+<p class="footer">Engineering Lab · Physics learning model · Use for conceptual exploration, not accelerator design or experimental safety decisions.</p>
+</div>
+<script>
+(()=>{
+const $=id=>document.getElementById(id), canvas=$("scene"),ctx=canvas.getContext("2d");
+const cfg={q:1,v0:.35,E:.45,f:.65,B:.8,rate:1};
+const bounds={xmin:0,xmax:6,ymin:-1.62,ymax:1.62};
+const cavity={x0:.72,x1:1.12}, magnet={x0:1.65,x1:4.45,y0:-1.18,y1:1.18};
+const trailMax=2400;let particle,trail=[],running=true,last=0,acc=0,raf=0;
+const c=1,dt=.0015;
+const sx=x=>x/(bounds.xmax-bounds.xmin)*canvas.width;
+const sy=y=>(bounds.ymax-y)/(bounds.ymax-bounds.ymin)*canvas.height;
+function reset(){const v=cfg.v0;particle={x:.12,y:0,px:cfg.q*0+v/Math.sqrt(1-v*v),py:0,t:0,alive:true};trail=[];acc=0;draw();updateStats()}
+function params(){cfg.q=+$("charge").value;cfg.v0=+$("initial").value;cfg.E=+$("electric").value;cfg.f=+$("frequency").value;cfg.B=+$("magnetic").value;cfg.rate=+$("rate").value;
+$("chargeText").textContent=cfg.q>0?"+1":"−1";$("initialText").textContent=cfg.v0.toFixed(2)+" c";$("electricText").textContent=cfg.E.toFixed(2);$("frequencyText").textContent=cfg.f.toFixed(2);$("magneticText").textContent=cfg.B.toFixed(2);$("rateText").textContent=cfg.rate.toFixed(2)+"×";}
+function fields(x,y,t){let ex=0,bz=0;if(x>=cavity.x0&&x<=cavity.x1&&Math.abs(y)<.34)ex=cfg.E*Math.sin(2*Math.PI*cfg.f*t);if(x>=magnet.x0&&x<=magnet.x1&&Math.abs(y)<1.18)bz=cfg.B;return {ex,bz};}
+function integrate(h){const p=particle;if(!p.alive)return;const f=fields(p.x,p.y,p.t),gamma=Math.sqrt(1+p.px*p.px+p.py*p.py),vx=p.px/gamma,vy=p.py/gamma;
+const ax=cfg.q*(f.ex+vy*f.bz),ay=cfg.q*(-vx*f.bz);
+p.px+=ax*h;p.py+=ay*h;const g2=Math.sqrt(1+p.px*p.px+p.py*p.py),vx2=p.px/g2,vy2=p.py/g2;
+p.x+=vx2*h;p.y+=vy2*h;p.t+=h;
+if(!Number.isFinite(p.x+p.y+p.px+p.py)||p.x>bounds.xmax||Math.abs(p.y)>2.2||p.x<-.2){p.alive=false;$("status").textContent="Particle left beamline";$("status").style.color="var(--amber)";}
+if(trail.length===0||p.t*1000%4<1.6){trail.push({x:p.x,y:p.y});if(trail.length>trailMax)trail.shift();}
+}
+function updateStats(){const g=Math.sqrt(1+particle.px**2+particle.py**2),v=Math.sqrt(particle.px**2+particle.py**2)/g;$("speedOut").textContent=v.toFixed(3);$("gammaOut").textContent=g.toFixed(3);$("energyOut").textContent=(g-1).toFixed(3);$("timeOut").textContent=particle.t.toFixed(2);}
+function arrow(x,y,dx,dy,color){const X=sx(x),Y=sy(y),ex=sx(x+dx),ey=sy(y+dy);ctx.strokeStyle=color;ctx.fillStyle=color;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(X,Y);ctx.lineTo(ex,ey);ctx.stroke();const a=Math.atan2(ey-Y,ex-X);ctx.beginPath();ctx.moveTo(ex,ey);ctx.lineTo(ex-8*Math.cos(a-.45),ey-8*Math.sin(a-.45));ctx.lineTo(ex-8*Math.cos(a+.45),ey-8*Math.sin(a+.45));ctx.closePath();ctx.fill();}
+function draw(){const w=canvas.width,h=canvas.height;ctx.clearRect(0,0,w,h);ctx.fillStyle="#06101d";ctx.fillRect(0,0,w,h);
+ctx.strokeStyle="#10263b";ctx.lineWidth=1;for(let x=0;x<=6.01;x+=.25){ctx.beginPath();ctx.moveTo(sx(x),0);ctx.lineTo(sx(x),h);ctx.stroke()}for(let y=-1.5;y<=1.51;y+=.25){ctx.beginPath();ctx.moveTo(0,sy(y));ctx.lineTo(w,sy(y));ctx.stroke()}
+ctx.strokeStyle="#58758e";ctx.setLineDash([8,8]);ctx.beginPath();ctx.moveTo(0,sy(0));ctx.lineTo(w,sy(0));ctx.stroke();ctx.setLineDash([]);
+ctx.fillStyle="#0c3142";ctx.fillRect(sx(cavity.x0),sy(.47),sx(cavity.x1)-sx(cavity.x0),sy(-.47)-sy(.47));ctx.strokeStyle="#62e6f5";ctx.lineWidth=2;ctx.strokeRect(sx(cavity.x0),sy(.47),sx(cavity.x1)-sx(cavity.x0),sy(-.47)-sy(.47));ctx.fillStyle="#9ceefa";ctx.font="bold 15px system-ui";ctx.fillText("RF CAVITY",sx(cavity.x0)-4,sy(.60));
+ctx.fillStyle="#102b50";ctx.fillRect(sx(magnet.x0),sy(magnet.y1),sx(magnet.x1)-sx(magnet.x0),sy(magnet.y0)-sy(magnet.y1));ctx.strokeStyle="#4d8be2";ctx.lineWidth=2;ctx.strokeRect(sx(magnet.x0),sy(magnet.y1),sx(magnet.x1)-sx(magnet.x0),sy(magnet.y0)-sy(magnet.y1));ctx.fillStyle="#9fc2ff";ctx.fillText("DIPOLE MAGNET · B ⊙",sx(magnet.x0)+12,sy(magnet.y1)+23);
+for(let x=magnet.x0+.2;x<magnet.x1-.1;x+=.34){for(let y=magnet.y0+.2;y<magnet.y1-.05;y+=.34){const X=sx(x),Y=sy(y);ctx.strokeStyle="#78a9ff88";ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(X,Y,5,0,Math.PI*2);ctx.stroke();ctx.beginPath();ctx.moveTo(X-2.5,Y-2.5);ctx.lineTo(X+2.5,Y+2.5);ctx.moveTo(X+2.5,Y-2.5);ctx.lineTo(X-2.5,Y+2.5);ctx.stroke();}}
+const phase=2*Math.PI*cfg.f*particle.t;for(let x=cavity.x0+.07;x<cavity.x1-.02;x+=.12){arrow(x,.31,0,-.14*Math.sin(phase)||.025,"#ffc66d");}
+ctx.fillStyle="#d8e8f8";ctx.font="12px system-ui";ctx.fillText("INJECTOR",sx(.08),sy(.20));ctx.fillText("BEAM DIRECTION →",sx(4.85),sy(-1.38));
+if(trail.length>1){ctx.beginPath();trail.forEach((p,i)=>{if(i===0)ctx.moveTo(sx(p.x),sy(p.y));else ctx.lineTo(sx(p.x),sy(p.y));});ctx.strokeStyle="#62e6f5";ctx.lineWidth=3;ctx.shadowColor="#62e6f5";ctx.shadowBlur=10;ctx.stroke();ctx.shadowBlur=0;}
+if(particle.alive){const X=sx(particle.x),Y=sy(particle.y);ctx.beginPath();ctx.arc(X,Y,8,0,Math.PI*2);ctx.fillStyle="#83efbd";ctx.shadowColor="#83efbd";ctx.shadowBlur=22;ctx.fill();ctx.shadowBlur=0;ctx.strokeStyle="#eafff5";ctx.lineWidth=2;ctx.stroke();}
+ctx.fillStyle="#8fa9c2";ctx.font="12px system-ui";ctx.fillText("SCHEMATIC · NORMALISED UNITS",14,h-14);}
+function loop(ts){if(!running)return;const elapsed=Math.min((ts-last)/1000||0,.05);last=ts;acc+=elapsed*cfg.rate;let n=0;while(acc>=dt&&n<500){integrate(dt);acc-=dt;n++;}draw();updateStats();if(!particle.alive){running=false;$("runState").textContent="● Stopped";$("play").textContent="▶ Resume";return;}raf=requestAnimationFrame(loop);}
+function play(){if(running){running=false;cancelAnimationFrame(raf);$("play").textContent="▶ Resume";$("runState").textContent="● Paused";}else{if(!particle.alive)reset();running=true;last=0;$("play").textContent="Ⅱ Pause";$("runState").textContent="● Running";raf=requestAnimationFrame(loop);}}
+["initial","electric","frequency","magnetic","rate","charge"].forEach(id=>$(id).addEventListener("input",()=>{params();if(id==="initial"||id==="charge")reset();draw();}));
+$("play").addEventListener("click",play);$("reset").addEventListener("click",()=>{reset();if(!running){running=true;$("runState").textContent="● Running";$("play").textContent="Ⅱ Pause";last=0;raf=requestAnimationFrame(loop);}});$("clear").addEventListener("click",()=>{trail=[];draw()});$("step").addEventListener("click",()=>{if(running)play();for(let i=0;i<Math.round(.01/dt);i++)integrate(dt);draw();updateStats();});
+$("preset").addEventListener("change",e=>{const sets={gentle:{initial:.25,electric:.18,frequency:.45,magnetic:.45,charge:1},strong:{initial:.3,electric:1.2,frequency:.7,magnetic:.5,charge:1},bend:{initial:.45,electric:.25,frequency:.65,magnetic:1.7,charge:1},negative:{initial:.35,electric:.45,frequency:.65,magnetic:.8,charge:-1}};if(e.target.value==="custom")return;const s=sets[e.target.value];$("initial").value=s.initial;$("electric").value=s.electric;$("frequency").value=s.frequency;$("magnetic").value=s.magnetic;$("charge").value=s.charge;params();reset();if(!running){running=true;$("runState").textContent="● Running";$("play").textContent="Ⅱ Pause";last=0;raf=requestAnimationFrame(loop);}});
+params();reset();raf=requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
