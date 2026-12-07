@@ -9,7 +9,7 @@ Visit the live [Engineering Lab website](https://heisenberg0699.github.io/engine
 ## Interactive projects
 
 ### Physics
-- [Particle Accelerator Laboratory](physics-simulations/particle-accelerator/index.html) — relativistic single-particle motion through a simplified RF cavity and dipole magnet
+- [Collider Ring Control Room](physics-simulations/particle-accelerator/index.html) — perspective-rendered circular beam pipe, relativistic single-particle orbit, RF cavity, dipole sectors, operator controls and optional synthesised audio
 - [Projectile Motion](physics-simulations/projectile-motion/index.html)
 - [2D Vector Lab](physics-simulations/vector-lab/index.html)
 - [Electric Field Explorer](physics-simulations/electric-field/index.html)
@@ -27,10 +27,9 @@ Visit the live [Engineering Lab website](https://heisenberg0699.github.io/engine
 - [Lab Notebook Template](LAB_NOTEBOOK_TEMPLATE.md)
 
 ## Learning principles
-
 - State assumptions and units.
 - Make calculations transparent.
 - Use simulations to build intuition, not as substitutes for measurements.
 - Verify results before applying them to real engineering work.
 
-**Scope:** Beginner learning project. Not professional engineering software or a substitute for applicable codes, qualified review or site-specific design. The accelerator page uses a simplified normalised model and is not suitable for accelerator design.
+**Scope:** Beginner learning project. Not professional engineering software or a substitute for applicable codes, qualified review or site-specific design. The collider page is a simplified normalised teaching model, not a CERN machine simulation or accelerator design tool.
