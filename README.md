@@ -4,11 +4,12 @@ A personal collection of interactive experiments and beginner-friendly tools for
 
 ## Open the lab
 
-When GitHub Pages is enabled, visit the [Engineering Lab website](https://heisenberg0699.github.io/engineering-lab/).
+Visit the live [Engineering Lab website](https://heisenberg0699.github.io/engineering-lab/).
 
 ## Interactive projects
 
 ### Physics
+- [Particle Accelerator Laboratory](physics-simulations/particle-accelerator/index.html) — relativistic single-particle motion through a simplified RF cavity and dipole magnet
 - [Projectile Motion](physics-simulations/projectile-motion/index.html)
 - [2D Vector Lab](physics-simulations/vector-lab/index.html)
 - [Electric Field Explorer](physics-simulations/electric-field/index.html)
@@ -32,4 +33,4 @@ When GitHub Pages is enabled, visit the [Engineering Lab website](https://heisen
 - Use simulations to build intuition, not as substitutes for measurements.
 - Verify results before applying them to real engineering work.
 
-**Scope:** Beginner learning project. Not professional engineering software or a substitute for applicable codes, qualified review or site-specific design.
+**Scope:** Beginner learning project. Not professional engineering software or a substitute for applicable codes, qualified review or site-specific design. The accelerator page uses a simplified normalised model and is not suitable for accelerator design.
