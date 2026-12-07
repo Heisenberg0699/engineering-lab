@@ -59,7 +59,7 @@ const trailMax=2400;let particle,trail=[],running=true,last=0,acc=0,raf=0;
 const c=1,dt=.0015;
 const sx=x=>x/(bounds.xmax-bounds.xmin)*canvas.width;
 const sy=y=>(bounds.ymax-y)/(bounds.ymax-bounds.ymin)*canvas.height;
-function reset(){const v=cfg.v0;particle={x:.12,y:0,px:cfg.q*0+v/Math.sqrt(1-v*v),py:0,t:0,alive:true};trail=[];acc=0;draw();updateStats()}
+function reset(){const v=cfg.v0;particle={x:.12,y:0,px:v/Math.sqrt(1-v*v),py:0,t:0,alive:true};trail=[];acc=0;$("status").textContent="Stable integration";$("status").style.color="var(--green)";draw();updateStats()}
 function params(){cfg.q=+$("charge").value;cfg.v0=+$("initial").value;cfg.E=+$("electric").value;cfg.f=+$("frequency").value;cfg.B=+$("magnetic").value;cfg.rate=+$("rate").value;
 $("chargeText").textContent=cfg.q>0?"+1":"−1";$("initialText").textContent=cfg.v0.toFixed(2)+" c";$("electricText").textContent=cfg.E.toFixed(2);$("frequencyText").textContent=cfg.f.toFixed(2);$("magneticText").textContent=cfg.B.toFixed(2);$("rateText").textContent=cfg.rate.toFixed(2)+"×";}
 function fields(x,y,t){let ex=0,bz=0;if(x>=cavity.x0&&x<=cavity.x1&&Math.abs(y)<.34)ex=cfg.E*Math.sin(2*Math.PI*cfg.f*t);if(x>=magnet.x0&&x<=magnet.x1&&Math.abs(y)<1.18)bz=cfg.B;return {ex,bz};}
