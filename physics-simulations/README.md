@@ -1,16 +1,11 @@
 # Physics Simulations
 
-Small browser-based experiments for learning physics.
+Interactive introductory models:
 
-## Available
+- [Projectile Motion](projectile-motion/index.html) — ideal 2D projectile model
+- [2D Vector Lab](vector-lab/index.html) — components and vector addition
+- [Electric Field Explorer](electric-field/index.html) — qualitative field direction for two point charges
+- [Simple Harmonic Motion](simple-harmonic-motion/index.html) — displacement, velocity, period and frequency
+- [Wave Interference](wave-interference/index.html) — superposition and phase difference
 
-- [Projectile Motion](projectile-motion/index.html) — ideal two-dimensional projectile motion without air resistance.
-
-## Planned topics
-
-- Uniform circular motion
-- Simple harmonic motion
-- Wave interference
-- Electric fields and potential
-
-These are learning models, not substitutes for laboratory measurements or engineering design calculations.
+These are simplified learning models. Read assumptions on each page; do not treat visualisations as laboratory data or engineering design tools.
